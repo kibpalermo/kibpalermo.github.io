@@ -3,33 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gestionale Commesse Aziendale</title>
+  <title>Gestionale Commesse</title>
   <link rel="icon" type="image/png" href="https://gruppokib.it/wp-content/uploads/2025/02/Risorsa-5@2xb-200x202.png">
+  <script>
+    (function () {
+      var execUrl = "https://script.google.com/macros/s/AKfycbwFZI8hcO7W4oyqPqQGh66ie0zPcIWaeaYCVM4_qfQH7wE2FJS5LghdNTvkcXIpP92I/exec";
+      var ua = navigator.userAgent || "";
+      var isPhone = /Android.*Mobile|iPhone|iPod/i.test(ua);
+
+      if (isPhone) {
+        window.location.replace(execUrl);
+      }
+    })();
+  </script>
   <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      html, body {
-        width: 100%;
-        min-height: 100dvh;
-        height: 100dvh;
-        overflow: hidden;
-      }
-      iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
-        display: block;
-      }
-    </style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
 </head>
 <body>
   <iframe
     src="https://script.google.com/macros/s/AKfycbwFZI8hcO7W4oyqPqQGh66ie0zPcIWaeaYCVM4_qfQH7wE2FJS5LghdNTvkcXIpP92I/exec"
     allow="clipboard-read; clipboard-write"
-    title="Gestionale Commesse Aziendale">
+    title="Gestionale Commesse">
   </iframe>
 </body>
 </html>
